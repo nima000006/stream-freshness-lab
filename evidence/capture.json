@@ -1,0 +1,109 @@
+{
+  "healthy": [
+    {
+      "kind": "open",
+      "at": 15
+    },
+    {
+      "kind": "sample",
+      "at": 115,
+      "arrival": 1797960963320,
+      "seq": 1,
+      "attempt": 1,
+      "emittedAt": 1797960963319,
+      "value": 43
+    },
+    {
+      "kind": "sample",
+      "at": 366,
+      "arrival": 1797960963571,
+      "seq": 2,
+      "attempt": 1,
+      "emittedAt": 1797960963570,
+      "value": 44
+    },
+    {
+      "kind": "sample",
+      "at": 616,
+      "arrival": 1797960963821,
+      "seq": 3,
+      "attempt": 1,
+      "emittedAt": 1797960963821,
+      "value": 45
+    },
+    {
+      "kind": "sample",
+      "at": 1002,
+      "arrival": 1797960964207,
+      "seq": 4,
+      "attempt": 1,
+      "emittedAt": 1797960964071,
+      "value": 46
+    }
+  ],
+  "silence": [
+    {
+      "kind": "open",
+      "at": 13
+    },
+    {
+      "kind": "sample",
+      "at": 1417,
+      "arrival": 1797960965990,
+      "seq": 1,
+      "attempt": 1,
+      "emittedAt": 1797960965988,
+      "value": 43
+    },
+    {
+      "kind": "sample",
+      "at": 2614,
+      "arrival": 1797960967187,
+      "seq": 2,
+      "attempt": 1,
+      "emittedAt": 1797960967186,
+      "value": 44
+    },
+    {
+      "kind": "sample",
+      "at": 2865,
+      "arrival": 1797960967438,
+      "seq": 3,
+      "attempt": 1,
+      "emittedAt": 1797960967437,
+      "value": 45
+    }
+  ],
+  "reconnect": [
+    {
+      "kind": "open",
+      "at": 14
+    },
+    {
+      "kind": "sample",
+      "at": 115,
+      "arrival": 1797960967886,
+      "seq": 1,
+      "attempt": 1,
+      "emittedAt": 1797960967885,
+      "value": 43
+    },
+    {
+      "kind": "error",
+      "at": 415
+    },
+    {
+      "kind": "open",
+      "at": 567
+    },
+    {
+      "kind": "sample",
+      "at": 1868,
+      "arrival": 1797960969639,
+      "seq": 1,
+      "attempt": 2,
+      "emittedAt": 1797960969638,
+      "value": 43
+    }
+  ]
+}

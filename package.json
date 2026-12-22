@@ -1,0 +1,28 @@
+{
+  "name": "stream-freshness-lab",
+  "version": "1.0.0",
+  "description": "Synthetic local SSE freshness test bench and offline captured replay",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:offline": "node tests/offline.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@sparticuz/chromium": "158.0.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}
